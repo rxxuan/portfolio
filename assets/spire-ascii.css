@@ -1,0 +1,35 @@
+/* Preserve the original ASCII rows while moving each letter as a unit. */
+.spire-preview,
+.spire-title,
+.case .ascii {
+  color: #d4d4d4;
+}
+.spire-preview.thumb {
+  display: grid;
+  place-items: center;
+  padding: 0 .35rem;
+}
+.spire-title {
+  display: flex;
+  justify-content: center;
+  padding: 1.1em 0 .6em;
+  font: clamp(.35rem, 1.65vw, 1rem)/1.15 Consolas, "Courier New", monospace;
+  white-space: pre;
+}
+.spire-letter {
+  flex: none;
+  animation: spire-letter-jump 4.2s step-end infinite;
+  animation-delay: var(--jump-delay);
+}
+.spire-row {
+  display: block;
+  position: relative;
+  left: var(--row-offset);
+}
+@keyframes spire-letter-jump {
+  0%, 6%, 100% { transform: translateY(0); }
+  2% { transform: translateY(-.8em); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spire-letter { animation: none; }
+}
