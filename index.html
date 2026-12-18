@@ -52,7 +52,7 @@
   object-fit: cover;
 }
 .about-portrait { aspect-ratio: 4 / 5; object-position: center 76%; }
-.about-topics, .about-photos {
+.about-topics {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1rem, 3vw, 2rem);
@@ -60,7 +60,7 @@
 .about-topics, .about-outside { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .about h3 { margin: 0; font-size: 1.2rem; color: var(--accent); }
 .about-topics p, .about-outside p { margin: .5rem 0 0; }
-.about-photos { margin-top: 1.1rem; max-width: 48rem; }
+.about-photos { margin-top: 1.1rem; max-width: 24rem; }
 .about-photos img { aspect-ratio: 4 / 3; }
 @media (max-width: 650px) {
   .about-intro, .about-topics { grid-template-columns: minmax(0, 1fr); }
@@ -76,7 +76,7 @@
 <div class="hero-intro">
 <h1 id="name">Ruoxin Huang</h1>
 <p class="hero-role">Gameplay Programmer</p>
-<p>Graduate student in Game Design, Development, and Innovation at Duke University.</p>
+<p>Duke University · Game Design, Development, and Innovation (GDDI) · Class of 2028</p>
 <p class="hero-availability">Seeking Summer 2027 gameplay programming internships.</p>
 <div class="hero-links">
 <a class="button" href="#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M3 12h18"/></svg><span>Selected Work</span></a>
@@ -90,12 +90,33 @@
 <section id="work" aria-labelledby="work-title">
 <h2 id="work-title">Selected Work</h2>
 <div class="grid">
+<article class="card">
+<span class="tag">Unreal Engine · GDDI Studio Project · Level Design &amp; QA</span>
+<h3>Please Act Normal</h3>
+<p>A large-scale 3D investigative game built in Unreal Engine as a Duke GDDI Studio Project. The team is in early development, and the prologue level design is complete.</p>
+<a class="project-link" href="please-act-normal.html">View Please Act Normal case study</a>
+</article>
+<article class="card">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stay-gameplay-poster.jpg"><img class="thumb" src="assets/stay-obsession-cover.gif" alt="A scene from Obsession, a film reference for STAY" loading="lazy"></picture>
+<p class="stay-cover-credit">Visual reference from <cite>Obsession</cite></p>
+<span class="tag">Unreal Engine 5 · C++ · Gameplay AI</span>
+<h3>STAY</h3>
+<p>A first-person psychological horror demo in Unreal Engine 5. Take the key, break Willow’s line of sight, and reach the front door.</p>
+<a class="project-link" href="stay.html">View STAY case study</a>
+</article>
 <article class="card featured">
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/holey-launcher-still.png"><img class="thumb" src="assets/holey-launcher.gif?v=2" alt="Holey Mole-y Playdate launcher animation"></picture>
 <span class="tag">Lua · Playdate SDK · Game Jam</span>
 <h3>Holey Mole-y!</h3>
 <p>I implemented all gameplay programming in Lua for this Playdate arcade game, including movement, combat, and scoring.</p>
 <a class="project-link" href="holey-moley.html">View Holey Mole-y! case study</a>
+</article>
+<article class="card">
+<img class="thumb" src="assets/digital-defense-combat.png" alt="Wave 28 in Digital Defense, with towers firing across a grid and character abilities shown on the right" loading="lazy">
+<span class="tag">Unity · Gameplay Systems · Tower Defense</span>
+<h3>Digital Defense</h3>
+<p>A roguelike tower defense game set during a 31-day crisis in a digital world. Tower upgrades and character abilities shape combat as the story branches.</p>
+<a class="project-link" href="digital-defense.html">View Digital Defense case study</a>
 </article>
 <article class="card">
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/clawzy-launcher-still.png"><img class="thumb" src="assets/clawzy-launcher.gif?v=3" alt="Clawzy Playdate launcher animation"></picture>
@@ -136,27 +157,6 @@
 <p>I built a playable Unity prototype during my Metadream internship to explore a possible game for Bondee.</p>
 <a class="project-link" href="hello-kitty-merch-match.html">View internship case study</a>
 </article>
-<article class="card">
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stay-gameplay-poster.jpg"><img class="thumb" src="assets/stay-obsession-cover.gif" alt="A scene from Obsession, a film reference for STAY" loading="lazy"></picture>
-<p class="stay-cover-credit">Visual reference from <cite>Obsession</cite></p>
-<span class="tag">Unreal Engine 5 · C++ · Gameplay AI</span>
-<h3>STAY</h3>
-<p>A first-person psychological horror demo in Unreal Engine 5. Take the key, break Willow’s line of sight, and reach the front door.</p>
-<a class="project-link" href="stay.html">View STAY case study</a>
-</article>
-<article class="card">
-<img class="thumb" src="assets/digital-defense-combat.png" alt="Wave 28 in Digital Defense, with towers firing across a grid and character abilities shown on the right" loading="lazy">
-<span class="tag">Unity · Gameplay Systems · Tower Defense</span>
-<h3>Digital Defense</h3>
-<p>A roguelike tower defense game set during a 31-day crisis in a digital world. Tower upgrades and character abilities shape combat as the story branches.</p>
-<a class="project-link" href="digital-defense.html">View Digital Defense case study</a>
-</article>
-<article class="card">
-<span class="tag">Unreal Engine · GDDI Studio Project · Level Design &amp; QA</span>
-<h3>Please Act Normal</h3>
-<p>A large-scale 3D investigative game built in Unreal Engine as a Duke GDDI Studio Project. The team is in early development, and the prologue level design is complete.</p>
-<a class="project-link" href="please-act-normal.html">View Please Act Normal case study</a>
-</article>
 </div>
 </section>
 <section id="about" class="about" aria-labelledby="about-title">
@@ -164,7 +164,7 @@
 <div class="about-intro">
   <div>
     <p class="about-lead">I’m Rosalind, a gameplay programmer who likes figuring out how a small change in the rules can change the way a game feels.</p>
-    <p>I’m pursuing a Master of Engineering in Game Design, Development, and Innovation at Duke University. I studied computer science and technology and minored in interaction design at ShanghaiTech University.</p>
+    <p>I’m pursuing a Master of Engineering in Game Design, Development, and Innovation at Duke University, where I’m part of the GDDI Class of 2028. I studied computer science and technology and minored in interaction design at ShanghaiTech University.</p>
   </div>
   <img class="about-portrait" src="assets/about-portrait.jpg" alt="Rosalind standing on a tree-lined street" loading="lazy">
 </div>
@@ -179,11 +179,11 @@
   </section>
 </div>
 <section class="about-outside">
-  <h3>Outside of games</h3>
-  <p>A couple of favorite snapshots, from a childhood trip in the mountains to a day at the Wizarding World.</p>
+  <h3>Outside of making games</h3>
+  <p>I love dancing, traveling, and creating content for social media. The photo is from a childhood trip to the mountains. I still like coming home from a trip with a camera roll full of little things I almost walked past.</p>
+  <p>My game nights can go from “one more run” in <i>Slay the Spire 2</i> to “one more day” in <i>Stardew Valley</i>. I like getting lost in <i>Rusty Lake</i> puzzles, exploring <i>Silver Pines</i>, and making my case in <i>Ace Attorney</i>. I also play <i>Resident Evil 4</i>, <i>Ori and the Will of the Wisps</i>, <i>Portal 2</i>, and <i>Black Myth: Wukong</i>.</p>
   <div class="about-photos">
     <img src="assets/about-childhood.jpg" alt="Rosalind as a child making a peace sign in front of a mountain" loading="lazy">
-    <img src="assets/about-theme-park.jpg" alt="Rosalind in a plush hat holding a drink at the Wizarding World" loading="lazy">
   </div>
 </section>
 </section>
