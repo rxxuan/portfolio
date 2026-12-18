@@ -60,10 +60,10 @@
 .about-topics, .about-outside { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .about h3 { margin: 0; font-size: 1.2rem; color: var(--accent); }
 .about-topics p, .about-outside p { margin: .5rem 0 0; }
-.about-photos { margin-top: 1.1rem; max-width: 24rem; }
+.about-outside { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2rem); align-items: start; }
 .about-photos img { aspect-ratio: 4 / 3; }
 @media (max-width: 650px) {
-  .about-intro, .about-topics { grid-template-columns: minmax(0, 1fr); }
+  .about-intro, .about-topics, .about-outside { grid-template-columns: minmax(0, 1fr); }
   .about-portrait { max-width: 16rem; }
 }
 .card .stay-cover-credit{font-size:.85rem;margin:-.65rem 0 .9rem}</style>
@@ -80,7 +80,7 @@
 <p class="hero-availability">Seeking Summer 2027 gameplay programming internships.</p>
 <div class="hero-links">
 <a class="button" href="#work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M3 12h18"/></svg><span>Selected Work</span></a>
-<a href="assets/Ruoxin-Huang-Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg><span>Resume</span></a>
+<a href="assets/Ruoxin-Huang-Resume.pdf?v=20261218"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg><span>Resume</span></a>
 <a href="mailto:huangrxx118@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email</span></a>
 <a href="https://rxxin.itch.io/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 4-2 5v2a2 2 0 0 0 4 0 2 2 0 0 0 5 0 2 2 0 0 0 5 0 2 2 0 0 0 4 0V9l-2-5zM5 13v7h14v-7m-9 7v-4h4v4"/></svg><span>itch.io</span></a>
 </div>
@@ -180,11 +180,13 @@
   </section>
 </div>
 <section class="about-outside">
-  <h3>Outside of making games</h3>
-  <p>I love dancing, traveling, and creating content for social media. The photo is from a childhood trip to the mountains. I still like coming home from a trip with a camera roll full of little things I almost walked past.</p>
-  <p>My game nights can go from “one more run” in <i>Slay the Spire 2</i> to “one more day” in <i>Stardew Valley</i>. I like getting lost in <i>Rusty Lake</i> puzzles, exploring <i>Silver Pines</i>, and making my case in <i>Ace Attorney</i>. I also play <i>Resident Evil 4</i>, <i>Ori and the Will of the Wisps</i>, <i>Portal 2</i>, and <i>Black Myth: Wukong</i>.</p>
   <div class="about-photos">
     <img src="assets/about-childhood.jpg" alt="Rosalind as a child making a peace sign in front of a mountain" loading="lazy">
+  </div>
+  <div class="about-outside-copy">
+    <h3>Outside of making games</h3>
+    <p>I love dancing, traveling, and creating content for social media. The photo is from a childhood trip to the mountains. I still like coming home from a trip with a camera roll full of little things I almost walked past.</p>
+    <p>My game nights can go from “one more run” in <i>Slay the Spire 2</i> to “one more day” in <i>Stardew Valley</i>. I like getting lost in <i>Rusty Lake</i> puzzles, exploring <i>Silver Pines</i>, and making my case in <i>Ace Attorney</i>. I also play <i>Resident Evil 4</i>, <i>Ori and the Will of the Wisps</i>, <i>Portal 2</i>, and <i>Black Myth: Wukong</i>.</p>
   </div>
 </section>
 </section>
